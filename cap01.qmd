@@ -54,7 +54,9 @@ Supongamos que el gerente comercial informa:
 -   Decir que:Las ventas crecieron un 15.8% entre enero y abril; es información.
 -   Explicar que: El crecimiento fue impulsado por una promoción dirigida a clientes frecuentes; es conocimiento.
 
-![Del activo estratégico a la ilusión de los datos](https://raw.githubusercontent.com/rcastroz/LibroCienciaDatos/main/Activo_Estrategico_v01.png){#fig-activo width="80%" fig-align="center"} \### Concepto clave:
+![Del activo estratégico a la ilusión de los datos](https://raw.githubusercontent.com/rcastroz/LibroCienciaDatos/main/Activo_Estrategico_v01.png){#fig-activo width="50%" fig-align="center"} \
+
+### Concepto clave:
 
 -   Datos: Hechos sin interpretar.
 -   Información: Datos organizados con significado.
