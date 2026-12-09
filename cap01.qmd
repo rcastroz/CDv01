@@ -1,0 +1,61 @@
+## ¿Qué es la Ciencia de Datos y por qué las matemáticas siguen siendo importantes?
+
+## Objetivos de aprendizaje
+
+Al finalizar este capítulo el lector será capaz de:
+
+-   Comprender qué es realmente la Ciencia de Datos.
+-   Diferenciar datos, información y conocimiento.
+-   Reconocer el papel de la estadística y las matemáticas.
+-   Entender para qué sirven R y Python.
+-   Resolver un primer caso básico de negocio utilizando datos.
+-   Realizar su primer análisis descriptivo en R y Python.
+
+## El problema de los datos
+
+Cada segundo las organizaciones generan enormes cantidades de información.
+
+### Un supermercado registra:
+
+-   Ventas
+-   Clientes
+-   Promociones
+-   Inventarios
+-   Reclamos
+
+### Un banco registra:
+
+-   Transacciones
+-   Créditos
+-   Pagos
+-   Fraudes
+
+### Una empresa de telecomunicaciones registra:
+
+-   Llamadas
+-   Consumo de datos
+-   Recargas
+-   Cancelaciones
+
+Pero tener datos no significa entender el negocio.
+
+### Ejemplo
+
+Supongamos que el gerente comercial informa:
+
+| Mes     | Ventas  |
+|---------|---------|
+| Enero   | 95,000  |
+| Febrero | 97,000  |
+| Marzo   | 105,000 |
+| Abril   | 110,000 |
+
+-   Los números por sí solos son datos.
+-   Decir que:Las ventas crecieron un 15.8% entre enero y abril; es información.
+-   Explicar que: El crecimiento fue impulsado por una promoción dirigida a clientes frecuentes; es conocimiento.
+
+![Del activo estratégico a la ilusión de los datos](https://raw.githubusercontent.com/rcastroz/LibroCienciaDatos/main/Activo_Estrategico_v01.png){#fig-activo width="80%" fig-align="center"} \### Concepto clave:
+
+-   Datos: Hechos sin interpretar.
+-   Información: Datos organizados con significado.
+-   Conocimiento: Información utilizada para tomar decisiones.

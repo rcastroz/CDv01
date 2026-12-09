@@ -1,0 +1,22 @@
+project:
+  type: book
+  output-dir: _book
+
+lang: es
+
+book:
+  title: "Fundamentos Cuantitativos para Ciencia de Datos"
+  subtitle: "Aplicados a los Negocios"
+  author: "Roberto Castro"
+  date: today
+  search: true
+  chapters:
+     - index.qmd
+     - cap01.qmd
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    number-sections: true
+    css: styles.css
